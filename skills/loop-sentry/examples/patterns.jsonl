@@ -1,0 +1,13 @@
+{"call":"open.index","kind":"read","status":"error","result":"missing"}
+{"call":"open.index","kind":"read","status":"error","result":"missing"}
+{"call":"open.index","kind":"read","status":"error","result":"missing"}
+{"call":"find.docs","kind":"read","status":"ok","result":"hit8"}
+{"call":"find.docs","kind":"read","status":"ok","result":"hit8"}
+{"call":"find.docs","kind":"read","status":"ok","result":"hit8"}
+{"call":"find.docs","kind":"read","status":"ok","result":"hit8"}
+{"call":"list.refs","kind":"read","status":"ok","result":"refs1"}
+{"call":"read.faq","kind":"read","status":"ok","result":"faq2"}
+{"call":"list.refs","kind":"read","status":"ok","result":"refs1"}
+{"call":"read.faq","kind":"read","status":"ok","result":"faq2"}
+{"call":"list.refs","kind":"read","status":"ok","result":"refs1"}
+{"call":"read.faq","kind":"read","status":"ok","result":"faq2"}

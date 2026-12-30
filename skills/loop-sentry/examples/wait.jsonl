@@ -1,0 +1,3 @@
+{"call":"job.state","kind":"read","status":"ok","result":"pending","poll_limit":3}
+{"call":"job.state","kind":"read","status":"ok","result":"pending","poll_limit":3}
+{"call":"job.state","kind":"read","status":"ok","result":"pending","poll_limit":3}

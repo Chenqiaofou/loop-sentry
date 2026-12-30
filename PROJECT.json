@@ -1,0 +1,13 @@
+{
+  "name": "loop-sentry",
+  "project_kind": "agent-skill",
+  "description": "Review a sanitized agent trace offline for stalled calls, exhausted polling budgets and writes that need verification.",
+  "trend_reference": "https://github.com/anomalyco/opencode/issues/56825",
+  "differentiation": "A portable, read-only skill ties exact JSONL spans to recovery steps, counts interleaved polls per call and flags a single uncertain write before any repeat.",
+  "entrypoint": "skills/loop-sentry/scripts/sentry.py",
+  "test_suite": "python-unittest",
+  "features": [
+    {"slug":"patterns","title":"Locate stalled calls","title_zh":"定位停滞的调用"},
+    {"slug":"retry","title":"Decide when to stop","title_zh":"判断何时停止"}
+  ]
+}

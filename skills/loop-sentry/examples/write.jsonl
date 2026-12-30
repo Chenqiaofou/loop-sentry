@@ -1,0 +1,2 @@
+{"call":"save.draft","kind":"write","status":"unknown","result":"timeout"}
+{"call":"list.drafts","kind":"read","status":"error","result":"unavailable"}

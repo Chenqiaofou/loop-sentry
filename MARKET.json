@@ -1,0 +1,16 @@
+{
+  "market_slug": "uncertain-write-reconciliation",
+  "demand_urls": [
+    "https://github.com/microsoft/agent-framework/issues/9204",
+    "https://github.com/anomalyco/opencode/issues/56825"
+  ],
+  "competitor_urls": [
+    "https://github.com/Ayubjon/loopstop",
+    "https://github.com/thisbejim/agentloop",
+    "https://github.com/g-shevchenko/agent-failure-loop-breaker",
+    "https://github.com/pavloparaschakis/agent-crash-test"
+  ],
+  "differentiation": "A portable offline skill flags even one failed or uncertain write by line number and guides an operator through checking authoritative state before replay. In the same sanitized trace it counts interleaved reads against fixed per-call limits, flags the first overrun and omits event labels from JSON reports.",
+  "uncertainty": "Based on supplied public descriptions, README observations and issue reports. Feature overlap is possible. These sources establish neither exclusivity nor market size. The skill cannot verify remote state or enforce a polling limit.",
+  "decision": "build"
+}
